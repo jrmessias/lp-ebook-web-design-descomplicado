@@ -29,7 +29,7 @@
     <TargetAudience />
     <BonusSection />
     <GuaranteeSection />
-    <TestimonialsSection />
+<!--    <TestimonialsSection />-->
     <CtaSection :payment-link="paymentLink" />
     <FaqSection />
     <AppFooter :payment-link="paymentLink" />
