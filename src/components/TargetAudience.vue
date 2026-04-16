@@ -15,7 +15,7 @@
         <div
           v-for="(profile, index) in profiles"
           :key="index"
-          class="flex items-start gap-4 p-5 rounded-2xl border border-surface-500 dark:border-surface-700 bg-surface-50 dark:bg-surface-900 hover:border-brand-300 dark:hover:border-brand-700 hover:shadow-sm transition-all duration-200"
+          class="flex items-start gap-4 p-5 rounded-2xl border border-surface-500 dark:border-surface-800 bg-surface-50 dark:bg-surface-900 hover:border-brand-300 dark:hover:border-brand-700 hover:shadow-sm transition-all duration-200"
         >
           <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-brand-50 dark:bg-brand-900/50 flex items-center justify-center">
             <svg class="w-5 h-5 text-brand-600 dark:text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" v-html="profile.svgPath"/>
