@@ -23,7 +23,7 @@
 
       <div class="mt-8 pt-6 border-t border-brand-900 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-brand-500">
         <p>&copy; {{ currentYear }} imj.dev. Todos os direitos reservados.</p>
-        <p>Produto digital distribuído via Hotmart.</p>
+        <p>Produto digital distribuído via Cakto.</p>
       </div>
     </div>
   </footer>

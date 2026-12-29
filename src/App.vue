@@ -51,7 +51,7 @@ import AppFooter from './components/AppFooter.vue';
 
 const isDarkMode = ref(false);
 const isDarkModeLocalStorageItem = 'color-theme';
-const paymentLink = ref('https://pay.hotmart.com/P99210697V');
+const paymentLink = ref('https://pay.cakto.com.br/32r7hay_1564791');
 
 const getTheme = () => {
   const stored = localStorage.getItem(isDarkModeLocalStorageItem);
